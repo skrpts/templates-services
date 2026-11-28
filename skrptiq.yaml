@@ -3,7 +3,7 @@ id: "155f70b0-f186-455a-ba47-7047ec118428"
 name: "templates-services"
 display_name: "Service Templates"
 description: "LLM providers, MCP servers, external services, and vector database templates"
-version: "1.0.4"
+version: "1.0.5"
 engine: ">=0.1.0"
 
 # --- Attribution ---
@@ -37,9 +37,6 @@ requires:
     - "network:localhost"
   data_handling: []
 
-# --- Manifest flags ---
-template: true
-
 # --- Contents ---
 contents:
   skills: 0
@@ -53,7 +50,7 @@ contents:
 
 security:
   status: "pass"
-  scanned_at: "2026-07-14T12:19:58.461Z"
+  scanned_at: "2026-11-28T16:39:36.807Z"
   scanner_version: "3.3.0"
   syntactic: "pass"
   structural: "pass"
